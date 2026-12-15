@@ -358,6 +358,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
+- <img src="https://blog.apify.com/content/images/2025/02/Apify_logo.png" height="14"/> [Zeitgeist AI RAG & B2B Data Suite](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server) - 10-in-1 MCP server and OpenAPI 3.0 gateway for ArXiv/PubMed paper RAG chunks, SEC EDGAR XBRL financial filings, OpenAPI docs chunking, and B2B buying-intent intelligence.
 
 <br />
 
